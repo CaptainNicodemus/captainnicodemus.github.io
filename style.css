@@ -5,10 +5,16 @@ body {
     background: #51D5FF;
 }
 
-.home-bg {
-    background: url(./img/bg.jpg) no-repeat, #51D5FF;
-    background-size: cover;
- 
+.home-bg::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    height: 100lvh;
+    background: url(./img/bg.jpg) center / cover no-repeat;
+    z-index: -1;
 }
 
 .box {
